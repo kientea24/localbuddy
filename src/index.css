@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Neo-brutalism color palette */
+    --background: 45 100% 96%; /* Cream/off-white */
+    --foreground: 0 0% 0%; /* Pure black */
+
+    --card: 45 100% 96%;
+    --card-foreground: 0 0% 0%;
+
+    --popover: 45 100% 96%;
+    --popover-foreground: 0 0% 0%;
+
+    --primary: 220 100% 50%; /* Bright blue */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 60 100% 50%; /* Bright yellow */
+    --secondary-foreground: 0 0% 0%;
+
+    --muted: 0 0% 85%;
+    --muted-foreground: 0 0% 25%;
+
+    --accent: 300 100% 50%; /* Bright magenta */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 100% 50%; /* Bright red */
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 120 100% 40%; /* Bright green */
+    --success-foreground: 0 0% 100%;
+
+    --warning: 30 100% 50%; /* Bright orange */
+    --warning-foreground: 0 0% 0%;
+
+    --border: 0 0% 0%; /* Black borders */
+    --input: 0 0% 100%; /* White inputs */
+    --ring: 220 100% 50%;
+
+    --radius: 0rem; /* Sharp corners */
+  }
+
+  .dark {
+    --background: 0 0% 5%; /* Very dark */
+    --foreground: 0 0% 100%; /* White text */
+
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 0 0% 10%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 220 100% 60%;
+    --primary-foreground: 0 0% 0%;
+
+    --secondary: 60 100% 60%;
+    --secondary-foreground: 0 0% 0%;
+
+    --muted: 0 0% 20%;
+    --muted-foreground: 0 0% 70%;
+
+    --accent: 300 100% 60%;
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 100% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 120 100% 50%;
+    --success-foreground: 0 0% 0%;
+
+    --warning: 30 100% 60%;
+    --warning-foreground: 0 0% 0%;
+
+    --border: 0 0% 100%;
+    --input: 0 0% 15%;
+    --ring: 220 100% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-bold;
+    font-family: "Arial Black", "Helvetica", sans-serif;
+  }
+
+  /* Neo-brutalism typography */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-black uppercase tracking-tight;
+  }
+
+  /* Neo-brutalism shadows */
+  .neo-shadow {
+    box-shadow: 4px 4px 0px 0px hsl(var(--foreground));
+  }
+
+  .neo-shadow-lg {
+    box-shadow: 8px 8px 0px 0px hsl(var(--foreground));
+  }
+
+  .neo-shadow-xl {
+    box-shadow: 12px 12px 0px 0px hsl(var(--foreground));
+  }
+
+  /* Neo-brutalism hover effects */
+  .neo-hover:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px 0px hsl(var(--foreground));
+  }
+
+  .neo-active:active {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0px 0px hsl(var(--foreground));
+  }
+}
